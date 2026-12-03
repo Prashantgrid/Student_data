@@ -1,0 +1,153 @@
+{
+  "created": "2023-05-21T03:37:28.963530+00:00",
+  "modified": "2023-05-22T02:27:00.367631+00:00",
+  "id": 7954007,
+  "conceptrecid": "7954006",
+  "doi": "10.5281/zenodo.7954007",
+  "conceptdoi": "10.5281/zenodo.7954006",
+  "doi_url": "https://doi.org/10.5281/zenodo.7954007",
+  "metadata": {
+    "title": "Time Series Measurement Data of Medium Voltage | Low Voltage [MV|LV] Feeders in Jabodetabek Regions Indonesia – District Incoming Transformers of 630 kVA & 400 kVA (20 kV | 0.4 kV)",
+    "doi": "10.5281/zenodo.7954007",
+    "publication_date": "2022-04-18",
+    "description": "<p>Time Series Measurement Data of Medium Voltage | Low Voltage (MV|LV] Feeders in Jabodetabek Regions Indonesia &ndash; District Incoming Transformers of 630 kVA &amp; 400 kVA&nbsp;(20 kV | 0.4 kV)<br>\nStandardized Power Quality Analyzer took the data within 1- and 5 minutes span data during seven days in 2016.&nbsp;<br>\nThe data consist&nbsp;of Voltage, Current, Active/Reactive/Apparent Power, Power Factor, and Total Harmonic Distortion (THD) within three-phase measurement. Related data was also included with it i.e., calculated data for active power losses, Unbalanced Voltage per phase, efficiency etc</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Abdul Wachid Syamroni",
+        "affiliation": "Indonesia National Research and Innovation Agency (BRIN)",
+        "orcid": "0000-0001-6047-0336"
+      },
+      {
+        "name": "Abduh Aziz Basharah",
+        "affiliation": "Indonesia National Research and Innovation Agency (BRIN)"
+      }
+    ],
+    "keywords": [
+      "Time Series Measurement data of Distribution System in Jabodetabek Region, Indonesia",
+      "Weekly Time Series Measurement data Incoming Distribution System (Medium to Low Voltage)",
+      "Time Series Measurement Data of (Medium to Low Voltage)",
+      "Minutes Time Series Measurement Data of Distribution System in Indonesia"
+    ],
+    "version": "1",
+    "language": "eng",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "inpes_research_group"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "7954006"
+          }
+        }
+      ]
+    },
+    "notes": "The activity was carried out as part of the research engineer in the Agency for the Assessment &amp; Application Technology/Badan Pengkajian dan Penerapan Teknologi (BPPT)"
+  },
+  "title": "Time Series Measurement Data of Medium Voltage | Low Voltage [MV|LV] Feeders in Jabodetabek Regions Indonesia – District Incoming Transformers of 630 kVA & 400 kVA (20 kV | 0.4 kV)",
+  "links": {
+    "self": "https://zenodo.org/api/records/7954007",
+    "self_html": "https://zenodo.org/records/7954007",
+    "preview_html": "https://zenodo.org/records/7954007?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.7954007",
+    "self_doi": "https://doi.org/10.5281/zenodo.7954007",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7954007",
+    "reserve_doi": "https://zenodo.org/api/records/7954007/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/7954006",
+    "parent_html": "https://zenodo.org/records/7954006",
+    "parent_doi": "https://doi.org/10.5281/zenodo.7954006",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7954006",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:7954007/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:7954007/sequence/default",
+    "files": "https://zenodo.org/api/records/7954007/files",
+    "media_files": "https://zenodo.org/api/records/7954007/media-files",
+    "latest": "https://zenodo.org/api/records/7954007/versions/latest",
+    "latest_html": "https://zenodo.org/records/7954007/latest",
+    "versions": "https://zenodo.org/api/records/7954007/versions",
+    "draft": "https://zenodo.org/api/records/7954007/draft",
+    "access_links": "https://zenodo.org/api/records/7954007/access/links",
+    "access_grants": "https://zenodo.org/api/records/7954007/access/grants",
+    "access_users": "https://zenodo.org/api/records/7954007/access/users",
+    "access_request": "https://zenodo.org/api/records/7954007/access/request",
+    "access": "https://zenodo.org/api/records/7954007/access",
+    "communities": "https://zenodo.org/api/records/7954007/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/7954007/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/7954007/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/7954007/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/7954007/quota-increase",
+    "requests": "https://zenodo.org/api/records/7954007/requests"
+  },
+  "updated": "2023-05-22T02:27:00.367631+00:00",
+  "recid": "7954007",
+  "revision": 6,
+  "files": [
+    {
+      "id": "d8cdc610-ea8c-4650-bb4c-6b55ea9467cb",
+      "key": "MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location4_400 kVA_5 Minutes Span.xlsx",
+      "size": 1121825,
+      "checksum": "md5:07808f40b648d15748712f789aa6f049",
+      "links": {
+        "self": "https://zenodo.org/api/records/7954007/files/MEASUREMENT%20DATA_MEDIUM%20VOLTAGE%20FEEDER_Location4_400%20kVA_5%20Minutes%20Span.xlsx/content"
+      }
+    },
+    {
+      "id": "093d47bc-2f2d-47ea-b009-5951e0e8baa3",
+      "key": "MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location3_400 kVA_5 Minutes Span.xlsx",
+      "size": 227809,
+      "checksum": "md5:7b163fd0a368ec061c7a4516d2fa594d",
+      "links": {
+        "self": "https://zenodo.org/api/records/7954007/files/MEASUREMENT%20DATA_MEDIUM%20VOLTAGE%20FEEDER_Location3_400%20kVA_5%20Minutes%20Span.xlsx/content"
+      }
+    },
+    {
+      "id": "9c47f8f8-19dd-481e-ba40-0f257402cc72",
+      "key": "MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location2_400 kVA_5 Minutes Span.xlsx",
+      "size": 225901,
+      "checksum": "md5:8cf50c5e7ce459a5a9caa62845c0fd6d",
+      "links": {
+        "self": "https://zenodo.org/api/records/7954007/files/MEASUREMENT%20DATA_MEDIUM%20VOLTAGE%20FEEDER_Location2_400%20kVA_5%20Minutes%20Span.xlsx/content"
+      }
+    },
+    {
+      "id": "0fc066f3-a294-47be-9b27-e797041ccba2",
+      "key": "MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location1_630 kVA_Minute Span.xlsx",
+      "size": 6787150,
+      "checksum": "md5:3702eacf98bb7db42d0c5430be5c650a",
+      "links": {
+        "self": "https://zenodo.org/api/records/7954007/files/MEASUREMENT%20DATA_MEDIUM%20VOLTAGE%20FEEDER_Location1_630%20kVA_Minute%20Span.xlsx/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "551108"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 441,
+    "unique_downloads": 329,
+    "views": 286,
+    "unique_views": 255,
+    "version_downloads": 441,
+    "version_unique_downloads": 329,
+    "version_unique_views": 254,
+    "version_views": 284
+  },
+  "state": "done",
+  "submitted": true
+}

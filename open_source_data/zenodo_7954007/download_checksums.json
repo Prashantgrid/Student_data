@@ -1,0 +1,60 @@
+{
+  "record_doi": "10.5281/zenodo.7954007",
+  "record_url": "https://zenodo.org/records/7954007",
+  "retrieved_on": "2026-12-03",
+  "total_original_bytes": 8362685,
+  "files": [
+    {
+      "path": "raw/MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location1_630 kVA_Minute Span.xlsx",
+      "source_url": "https://zenodo.org/api/records/7954007/files/MEASUREMENT%20DATA_MEDIUM%20VOLTAGE%20FEEDER_Location1_630%20kVA_Minute%20Span.xlsx/content",
+      "expected_bytes": 6787150,
+      "observed_bytes": 6787150,
+      "source_checksum": "md5:3702eacf98bb7db42d0c5430be5c650a",
+      "md5": "3702eacf98bb7db42d0c5430be5c650a",
+      "sha256": "aab3c4be2e8ed7c1d10954c9750705b420b52d7888cef984dd0d3f2bba85f753",
+      "git_blob_sha1": "35aa2431d343440be5e92b113db157fbefd31dc9",
+      "size_verified": true,
+      "source_md5_verified": true,
+      "xlsx_zip_integrity_verified": true
+    },
+    {
+      "path": "raw/MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location2_400 kVA_5 Minutes Span.xlsx",
+      "source_url": "https://zenodo.org/api/records/7954007/files/MEASUREMENT%20DATA_MEDIUM%20VOLTAGE%20FEEDER_Location2_400%20kVA_5%20Minutes%20Span.xlsx/content",
+      "expected_bytes": 225901,
+      "observed_bytes": 225901,
+      "source_checksum": "md5:8cf50c5e7ce459a5a9caa62845c0fd6d",
+      "md5": "8cf50c5e7ce459a5a9caa62845c0fd6d",
+      "sha256": "43313f46a03c6baca940e09b909ff3c1e07d3694e6dfe03d0841d50a8b380435",
+      "git_blob_sha1": "079c16fc40aa1b9235a1c6b9889d590c737721f7",
+      "size_verified": true,
+      "source_md5_verified": true,
+      "xlsx_zip_integrity_verified": true
+    },
+    {
+      "path": "raw/MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location3_400 kVA_5 Minutes Span.xlsx",
+      "source_url": "https://zenodo.org/api/records/7954007/files/MEASUREMENT%20DATA_MEDIUM%20VOLTAGE%20FEEDER_Location3_400%20kVA_5%20Minutes%20Span.xlsx/content",
+      "expected_bytes": 227809,
+      "observed_bytes": 227809,
+      "source_checksum": "md5:7b163fd0a368ec061c7a4516d2fa594d",
+      "md5": "7b163fd0a368ec061c7a4516d2fa594d",
+      "sha256": "b72e31318817dfddd35d01a659a54b9fe4cdb855ecf7746b6e8931824120ceca",
+      "git_blob_sha1": "b2087059e571c12544da4e071f609b38db6c334d",
+      "size_verified": true,
+      "source_md5_verified": true,
+      "xlsx_zip_integrity_verified": true
+    },
+    {
+      "path": "raw/MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location4_400 kVA_5 Minutes Span.xlsx",
+      "source_url": "https://zenodo.org/api/records/7954007/files/MEASUREMENT%20DATA_MEDIUM%20VOLTAGE%20FEEDER_Location4_400%20kVA_5%20Minutes%20Span.xlsx/content",
+      "expected_bytes": 1121825,
+      "observed_bytes": 1121825,
+      "source_checksum": "md5:07808f40b648d15748712f789aa6f049",
+      "md5": "07808f40b648d15748712f789aa6f049",
+      "sha256": "e413db44f59d18e3d95223bda1120650bd3bea462f7d9316be4eb8a2b988e5cb",
+      "git_blob_sha1": "2b908302ba14bc72f9ef06cbecd2b95d1edb2ff9",
+      "size_verified": true,
+      "source_md5_verified": true,
+      "xlsx_zip_integrity_verified": true
+    }
+  ]
+}

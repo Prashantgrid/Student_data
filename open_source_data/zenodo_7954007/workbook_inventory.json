@@ -1,0 +1,325 @@
+{
+  "note": "Structural inventory only; XML row counts are not counts of validated measurement samples. Numeric Excel timestamps are retained as stored.",
+  "files": [
+    {
+      "path": "raw/MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location1_630 kVA_Minute Span.xlsx",
+      "sheets": [
+        {
+          "name": "Location1",
+          "sheetId": "1",
+          "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+        }
+      ],
+      "worksheet_structure": [
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "dimension": "A1:EB10028",
+          "xml_row_count_not_validated_sample_count": 10026,
+          "first_eight_xml_rows": [
+            {
+              "excel_row": "1",
+              "cells": {
+                "A1": "HIOKI 3169 ID(Ver1.05)",
+                "B1": "1"
+              }
+            },
+            {
+              "excel_row": "2",
+              "cells": {
+                "A2": "SERIAL",
+                "B2": "90518406"
+              }
+            },
+            {
+              "excel_row": "3",
+              "cells": {
+                "A3": "CIRCUIT",
+                "B3": "1"
+              }
+            },
+            {
+              "excel_row": "4",
+              "cells": {
+                "A4": "WIRING",
+                "B4": "3P4W"
+              }
+            },
+            {
+              "excel_row": "5",
+              "cells": {
+                "A5": "CALCULATION VAR",
+                "B5": "OFF"
+              }
+            },
+            {
+              "excel_row": "6",
+              "cells": {
+                "A6": "FREQUENCY",
+                "B6": "50Hz"
+              }
+            },
+            {
+              "excel_row": "7",
+              "cells": {
+                "A7": "SAMPLING",
+                "B7": "FIX"
+              }
+            },
+            {
+              "excel_row": "8",
+              "cells": {
+                "A8": "INTERVAL",
+                "B8": "1min"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "raw/MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location2_400 kVA_5 Minutes Span.xlsx",
+      "sheets": [
+        {
+          "name": "Location2",
+          "sheetId": "1",
+          "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+        }
+      ],
+      "worksheet_structure": [
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "dimension": "A1:O1984",
+          "xml_row_count_not_validated_sample_count": 1978,
+          "first_eight_xml_rows": [
+            {
+              "excel_row": "1",
+              "cells": {
+                "A1": "Measuring Data :Location 2"
+              }
+            },
+            {
+              "excel_row": "2",
+              "cells": {
+                "A2": "Thursday June 3,  - Thursday 10, 2016"
+              }
+            },
+            {
+              "excel_row": "3",
+              "cells": {
+                "A3": "Measurment :  HIOKI 3169  "
+              }
+            },
+            {
+              "excel_row": "4",
+              "cells": {
+                "A4": "Transformer Capacity : 400 kVA"
+              }
+            },
+            {
+              "excel_row": "5",
+              "cells": {
+                "A5": "Voltage Ratio : 20,000/400 V"
+              }
+            },
+            {
+              "excel_row": "6",
+              "cells": {}
+            },
+            {
+              "excel_row": "7",
+              "cells": {
+                "A7": "Date",
+                "B7": "Time",
+                "C7": "U1(Volt)",
+                "D7": "U2(Volt)",
+                "E7": "U3(Volt)",
+                "F7": "Uave",
+                "G7": "I 1(A)",
+                "H7": "I 2(A)",
+                "I7": "I 3(A)",
+                "J7": "I ave",
+                "K7": "P ( Watt)",
+                "L7": "Q (Var)",
+                "M7": "S (VA)",
+                "N7": "PF",
+                "O7": "F (Hz)"
+              }
+            },
+            {
+              "excel_row": "8",
+              "cells": {
+                "A8": "42524",
+                "B8": "0.61846064814814816",
+                "C8": "222.24",
+                "D8": "225.46",
+                "E8": "221.61",
+                "F8": "223.11",
+                "G8": "398.2",
+                "H8": "314.39999999999998",
+                "I8": "365.2",
+                "J8": "359.3",
+                "K8": "227910",
+                "L8": "76290",
+                "M8": "240340",
+                "N8": "0.94830000000000003",
+                "O8": "49.860999999999997"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "raw/MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location3_400 kVA_5 Minutes Span.xlsx",
+      "sheets": [
+        {
+          "name": "Location3",
+          "sheetId": "1",
+          "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+        }
+      ],
+      "worksheet_structure": [
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "dimension": "A1:S1993",
+          "xml_row_count_not_validated_sample_count": 1993,
+          "first_eight_xml_rows": [
+            {
+              "excel_row": "1",
+              "cells": {
+                "A1": "Measuring Data : Location3"
+              }
+            },
+            {
+              "excel_row": "2",
+              "cells": {
+                "A2": "Friday June 3,  - Friday 10, 2016"
+              }
+            },
+            {
+              "excel_row": "3",
+              "cells": {
+                "A3": "Measurment :  HIOKI 3169  "
+              }
+            },
+            {
+              "excel_row": "4",
+              "cells": {
+                "A4": "Transformer Capacity : 400 kVA"
+              }
+            },
+            {
+              "excel_row": "5",
+              "cells": {
+                "A5": "Voltage Ratio : 20,000/400 V"
+              }
+            },
+            {
+              "excel_row": "6",
+              "cells": {}
+            },
+            {
+              "excel_row": "7",
+              "cells": {}
+            },
+            {
+              "excel_row": "8",
+              "cells": {
+                "A8": "Date",
+                "B8": "Time",
+                "C8": "U1(Volt)",
+                "D8": "U2(Volt)",
+                "E8": "U3(Volt)",
+                "F8": "Uave",
+                "G8": "I 1(A)",
+                "H8": "I 2(A)",
+                "I8": "I 3(A)",
+                "J8": "I ave",
+                "K8": "P ( Watt)",
+                "L8": "Q (Var)",
+                "M8": "S (VA)",
+                "N8": "PF",
+                "O8": "F (Hz)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "raw/MEASUREMENT DATA_MEDIUM VOLTAGE FEEDER_Location4_400 kVA_5 Minutes Span.xlsx",
+      "sheets": [
+        {
+          "name": "Location4",
+          "sheetId": "1",
+          "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+        }
+      ],
+      "worksheet_structure": [
+        {
+          "worksheet_xml": "xl/worksheets/sheet1.xml",
+          "dimension": "A1:CX1752",
+          "xml_row_count_not_validated_sample_count": 1751,
+          "first_eight_xml_rows": [
+            {
+              "excel_row": "1",
+              "cells": {
+                "A1": "HIOKI 3169 ID(Ver1.05)",
+                "B1": "1"
+              }
+            },
+            {
+              "excel_row": "2",
+              "cells": {
+                "A2": "SERIAL",
+                "B2": "90518406"
+              }
+            },
+            {
+              "excel_row": "3",
+              "cells": {
+                "A3": "CIRCUIT",
+                "B3": "1"
+              }
+            },
+            {
+              "excel_row": "4",
+              "cells": {
+                "A4": "WIRING",
+                "B4": "3P4W"
+              }
+            },
+            {
+              "excel_row": "5",
+              "cells": {
+                "A5": "CALCULATION VAR",
+                "B5": "OFF"
+              }
+            },
+            {
+              "excel_row": "6",
+              "cells": {
+                "A6": "FREQUENCY",
+                "B6": "50Hz"
+              }
+            },
+            {
+              "excel_row": "7",
+              "cells": {
+                "A7": "SAMPLING",
+                "B7": "FIX"
+              }
+            },
+            {
+              "excel_row": "8",
+              "cells": {
+                "A8": "INTERVAL",
+                "B8": "5min"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
