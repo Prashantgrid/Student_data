@@ -41,8 +41,8 @@
     },
     {
       "path": "overpass_response.json",
-      "bytes": 280012,
-      "sha256": "63437bd15f7a1096621ab17938aec168303130e5da45cb335d83ed2470f37371"
+      "bytes": 280011,
+      "sha256": "88b4062533675d830c642ec26ccbb7cd82bf79d17ca51974d5e5864490598825"
     }
   ]
 }
