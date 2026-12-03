@@ -1,0 +1,48 @@
+{
+  "area_name": "Pesona Khayangan / Jalan Sentosa Raya area, Depok, West Java, Indonesia",
+  "retrieved_on": "2026-12-03",
+  "osm_database_timestamp": "2026-12-03T19:32:57Z",
+  "bbox_south_west_north_east": [
+    -6.383809,
+    106.841193,
+    -6.380191,
+    106.844807
+  ],
+  "centre_latitude_longitude": [
+    -6.382,
+    106.843
+  ],
+  "approximate_width_height_metres": [
+    399.83,
+    400.11
+  ],
+  "coordinate_reference_system": "WGS 84 longitude/latitude (GeoJSON RFC 7946)",
+  "feature_count": 595,
+  "counts_by_tag": {
+    "building": 525,
+    "highway": 70,
+    "power": 0
+  },
+  "geometry_counts": {
+    "Polygon": 525,
+    "LineString": 70
+  },
+  "attribution": "© OpenStreetMap contributors",
+  "licence": "ODbL-1.0",
+  "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "relationship_to_brin_transformers": "Unknown; geographical example only",
+  "electrical_topology_verified": false,
+  "geometry_clipped_to_bbox": false,
+  "files": [
+    {
+      "path": "neighbourhood.geojson",
+      "bytes": 413755,
+      "sha256": "48fee68c2f7a185aff15453f29ce1bd0dbc0225a10fd2a30f8045a67d6911842"
+    },
+    {
+      "path": "overpass_response.json",
+      "bytes": 280012,
+      "sha256": "63437bd15f7a1096621ab17938aec168303130e5da45cb335d83ed2470f37371"
+    }
+  ]
+}
