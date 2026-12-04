@@ -1,0 +1,13 @@
+{
+  "source_archive": "Indonesia_rooftop_PV_code_v14(2).zip",
+  "input_sha256": {
+    "mc_base": "8c947c0f44019d6df02d3cdcb7e839cfca423b1e0801b2cbf27e58ba389e4eb8",
+    "revision/sens_kit05": "2f1753e37e3299f8f793cdc08f74bc7acdab9c78c4a687194bee142870e9ee74"
+  },
+  "source_manuscript_archive": "Indonesia-study(1).zip",
+  "definition": "Select the PV case with maximum dNPV, then compare with grid only or HEMS only; viability requires a positive difference.",
+  "population": "100 synthetic households per rating; 900 households total; the same households in both price scenarios.",
+  "intervals": "Empirical 25th and 75th percentiles, not confidence intervals.",
+  "main_figure": "Approved horizontal comparison of viability, optimal size and simple payback; size and payback use the same selected systems. Typeface matches the manuscript Times style.",
+  "rounding": "Size labels: 0.01 kWp; payback: 0.1 year. CSVs retain additional precision."
+}

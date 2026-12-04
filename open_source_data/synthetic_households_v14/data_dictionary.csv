@@ -1,0 +1,49 @@
+table,field,unit,description
+household,va,VA,Subscribed connection rating; pair with idx for identity
+household,idx,integer,Draw index within rating; main sample 0-99; independent sample 100-199
+household,seed,integer,100000*(ascending rating index+1)+idx
+household,occupied_daytime,boolean,Synthetic household occupancy type
+household,n_ac,count,Number of air-conditioning units
+household,intensity_scale,ratio,Household consumption intensity relative to the connection-class mean
+household,annual_kwh,kWh/year,Full-calendar generated baseline household consumption; differs from representative-day estimated load
+household,modelled_appliance_share,ratio,Explicit modelled appliance energy divided by generated annual household consumption
+household,own_washer,boolean,Owns washing machine
+household,own_pump_tank,boolean,Owns pump with water storage tank
+household,own_water_heater,boolean,Owns water heater
+household,own_ev,boolean,Owns electric vehicle
+household,own_emoto,boolean,Owns electric motorcycle
+household,own_dishwasher,boolean,Owns dishwasher
+household,share_09_15,ratio,Baseline demand share from 09:00 to 15:00
+outcome,home,boolean,Occupancy indicator corresponding to occupied_daytime
+outcome,kint,ratio,Consumption intensity corresponding to intensity_scale
+outcome,explicit_share,ratio,Appliance share corresponding to modelled_appliance_share
+outcome,own_wh,boolean,Water-heater ownership; corresponding to own_water_heater
+outcome,own_dw,boolean,Dishwasher ownership; corresponding to own_dishwasher
+outcome,case,code,C0 grid only; C1 HEMS only; C2 PV; C3 PV+HEMS; C4 PV+BESS; C5 PV+BESS+HEMS
+outcome,status,text,Original solver status; use when selecting usable outcomes
+outcome,Kpv,kWp,Installed PV capacity
+outcome,Kinv,kW,PV inverter power capacity
+outcome,Ebat,kWh,Installed nominal battery energy capacity
+outcome,Pbat,kW,Battery converter power capacity
+outcome,y,JSON object,Device-control investment choices
+outcome,n_dev,count,Controlled devices
+outcome,NPC,IDR,Optimisation objective net present cost; penalty terms can apply in paid-control cases
+outcome,bill_year,IDR/year,Annual electricity bill under the solved configuration
+outcome,bill0,IDR/year,Grid-only baseline bill
+outcome,dNPV,IDR,Net present improvement against C0 according to the stored run objective
+outcome,npv_cf,IDR,Stored cash-flow net present value
+outcome,payback,years,Simple payback; missing entries retain source meaning
+outcome,dpayback,years,Discounted payback; missing entries retain source meaning
+outcome,irr,ratio,Real internal rate of return
+outcome,load,kWh/year,Representative-day-weighted total configuration load
+outcome,imp,kWh/year,Representative-day-weighted grid imports
+outcome,pv_av,kWh/year,Available PV energy
+outcome,pv_used,kWh/year,PV energy used
+outcome,spill,kWh/year,Unused PV energy
+outcome,peak_imp,kW,Reported peak grid import
+outcome,scr,ratio,Self-consumption ratio
+outcome,ssr,ratio,Self-sufficiency ratio
+profile,va|idx|case|season,96 kW values,Representative-day-weighted seasonal mean import; 15-minute slots; season wet or dry
+figure_export,recommended_pv_kwp,kWp,Selected capacity if viable; zero for nonviable households
+figure_export,candidate_pv_kwp,kWp,Best forced-PV alternative; not necessarily a viable recommendation
+figure_export,npv_vs_best_without_pv_idr,IDR,PV candidate value against the better of grid-only and HEMS-only options

@@ -1,0 +1,76 @@
+{
+  "title": "Indonesia synthetic household dataset and saved study runs",
+  "study_version": "v14",
+  "published_to_repository_date": "2026-12-04",
+  "main_sample_households": 900,
+  "households_per_rating": 100,
+  "connection_ratings_va": [
+    900,
+    1300,
+    2200,
+    3500,
+    4400,
+    5500,
+    6600,
+    7700,
+    10600
+  ],
+  "distinct_rating_draw_pairs_across_saved_runs": 1800,
+  "identity_note": "Use (va, idx); a shared ID across scenarios is a paired draw, not an additional observed home.",
+  "household_seed_formula": "100000 * (zero_based_rating_index + 1) + idx",
+  "configurations": {
+    "C0": "Grid only",
+    "C1": "HEMS only",
+    "C2": "PV only",
+    "C3": "PV + HEMS",
+    "C4": "PV + BESS",
+    "C5": "PV + BESS + HEMS"
+  },
+  "saved_run_folders": 47,
+  "household_case_rows_across_runs": 58493,
+  "seasonal_profiles_across_runs": 116974,
+  "profile_interval_minutes": 15,
+  "profile_values_per_day": 96,
+  "profile_unit": "kW",
+  "profile_type": "Representative-day-weighted seasonal mean grid import",
+  "profile_key_format": "va|idx|case|season",
+  "seasons": [
+    "wet",
+    "dry"
+  ],
+  "wet_months": [
+    1,
+    2,
+    3,
+    11,
+    12
+  ],
+  "model_calendar_year": 2026,
+  "full_year_household_time_series_included": false,
+  "observed_household_meter_records_included": false,
+  "data_origin": "Bottom-up stochastic appliance and occupancy model using survey priors and calibrated residual shapes.",
+  "pv_note": "Saved study results use the original partner-derived PV input. The supplied synthetic PV library is a substitute and gives different rerun results.",
+  "source_archives": [
+    {
+      "name": "Indonesia_rooftop_PV_code_v14(2).zip",
+      "bytes": 64602522,
+      "sha256": "ea6499727f3b58d99aaa048e210cd6ee9fa97ceda317d17488b80a312e654b66"
+    },
+    {
+      "name": "Indonesia-study(1).zip",
+      "bytes": 6205396,
+      "sha256": "ff25d13046ad91388a03586144d3849015aef5d4731f392b4d15b639f82fc319"
+    }
+  ],
+  "copy_policy": "All 226 saved results data files and three public input files are copied byte-for-byte; transient progress.txt logs are omitted. Two later household figure-export tables are copied byte-for-byte.",
+  "figure_provenance_note": "A private ChatGPT file identifier was removed from the figure provenance JSON; numerical data and scientific definitions are preserved.",
+  "archived_diagnostics_note": "Original solve statuses and diagnostic patch rows are retained. matrix/patch_paid_base has two recorded rows per household-case key; see duplicate_case_keys and status_counts_json in run_inventory.csv. Do not count diagnostic patches as independent households.",
+  "validation": {
+    "main_sample_ids_unique": true,
+    "main_sample_seed_formula_checked": true,
+    "main_sample_all_six_cases_optimal": true,
+    "all_run_profile_keys_match_rows": true,
+    "all_profiles_numeric_finite_length_96": true,
+    "copied_file_bytes_match_source_archives": true
+  }
+}

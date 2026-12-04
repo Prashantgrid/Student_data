@@ -1,0 +1,5 @@
+run,rows,max_abs_m,share_within_1e4,patched_rows,max_abs_patched_m
+mc_base,5400,5.478657633066178e-07,1.0,6,2.141366049053453
+revision/sens_kit05,2534,3.363068522885442e-07,1.0,0,0.0
+matrix/paid_base,5400,,0.9974074074074074,0,0.0
+matrix/paid_kit,5400,,0.9974074074074074,0,0.0

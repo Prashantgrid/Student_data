@@ -1,0 +1,41 @@
+check,va,n,predicted_share,reoptimised_share,agree
+Battery at half price,all,90,0.4666666666666667,0.4888888888888889,0.9777777777777777
+Battery at half price,900,10,0.0,0.0,1.0
+Battery at half price,1300,10,0.0,0.0,1.0
+Battery at half price,2200,10,0.0,0.0,1.0
+Battery at half price,3500,10,0.4,0.4,1.0
+Battery at half price,4400,10,0.6,0.7,0.9
+Battery at half price,5500,10,0.7,0.7,1.0
+Battery at half price,6600,10,0.6,0.7,0.9
+Battery at half price,7700,10,0.9,0.9,1.0
+Battery at half price,10600,10,1.0,1.0,1.0
+HEMS at half price,all,90,0.26666666666666666,0.26666666666666666,0.9777777777777777
+HEMS at half price,900,10,0.0,0.0,1.0
+HEMS at half price,1300,10,0.0,0.0,1.0
+HEMS at half price,2200,10,0.0,0.0,1.0
+HEMS at half price,3500,10,0.2,0.2,0.8
+HEMS at half price,4400,10,0.2,0.2,1.0
+HEMS at half price,5500,10,0.3,0.3,1.0
+HEMS at half price,6600,10,0.5,0.5,1.0
+HEMS at half price,7700,10,0.4,0.4,1.0
+HEMS at half price,10600,10,0.8,0.8,1.0
+PV at three-quarters price,all,180,0.6666666666666666,0.6666666666666666,1.0
+PV at three-quarters price,900,20,0.05,0.05,1.0
+PV at three-quarters price,1300,20,0.05,0.05,1.0
+PV at three-quarters price,2200,20,0.3,0.3,1.0
+PV at three-quarters price,3500,20,0.75,0.75,1.0
+PV at three-quarters price,4400,20,1.0,1.0,1.0
+PV at three-quarters price,5500,20,0.85,0.85,1.0
+PV at three-quarters price,6600,20,1.0,1.0,1.0
+PV at three-quarters price,7700,20,1.0,1.0,1.0
+PV at three-quarters price,10600,20,1.0,1.0,1.0
+"HEMS free, no standby (PV vs PV + HEMS)",all,900,0.48,0.6033333333333334,0.8744444444444445
+"HEMS free, no standby (PV vs PV + HEMS)",900,100,0.0,0.0,1.0
+"HEMS free, no standby (PV vs PV + HEMS)",1300,100,0.0,0.02,0.98
+"HEMS free, no standby (PV vs PV + HEMS)",2200,100,0.02,0.23,0.79
+"HEMS free, no standby (PV vs PV + HEMS)",3500,100,0.47,0.61,0.86
+"HEMS free, no standby (PV vs PV + HEMS)",4400,100,0.57,0.81,0.76
+"HEMS free, no standby (PV vs PV + HEMS)",5500,100,0.68,0.84,0.84
+"HEMS free, no standby (PV vs PV + HEMS)",6600,100,0.81,0.97,0.84
+"HEMS free, no standby (PV vs PV + HEMS)",7700,100,0.86,0.98,0.88
+"HEMS free, no standby (PV vs PV + HEMS)",10600,100,0.91,0.97,0.92

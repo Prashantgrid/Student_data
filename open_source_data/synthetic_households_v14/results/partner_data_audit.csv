@@ -1,0 +1,9 @@
+hid,class_va,system,pv_kwp,bat_kwh,first,last,rows,days,complete_days,cadence,dup_ts,P_rows,Q_rows,PV_rows,P_neg_share,P_min,P_max,P_mean,p_source,pv_neg_rows
+H01,7700,hybrid,3.3,5.0,2026-07-02,2026-09-01,5585,62,46,15-min,0,5585,0,0,0.0,0.3365,6.0143,2.637966374216652,Main energy meter (installation point to be confirmed),0
+H02,10500,hybrid,2.36,1.5,2026-07-02,2026-09-01,5807,62,51,15-min,0,5807,0,0,0.0,0.2854,8.8536,3.5811997761322543,Main energy meter (installation point to be confirmed),0
+H03,5500,on_grid,3.0,0.0,2026-01-01,2026-09-01,3136,148,119,one 15-min sample per hour (:30),0,3136,0,0,0.002551020408163265,-0.6658,5.5641,3.1149195471938773,Main energy meter (installation point to be confirmed),0
+H04,16500,hybrid,12.0,10.0,2026-01-01,2026-08-21,5590,233,232,one 15-min sample per hour (:30),0,5590,0,5590,0.0,0.1405,7.5079,3.717688121645796,Inverter-side AC consumption,0
+H05,16500,on_grid,3.2,0.0,2026-01-01,2026-09-01,5856,244,244,one 15-min sample per hour (:30),0,5856,0,0,0.11150956284153006,-6.8398,13.7962,2.7102977971311475,Grid-side meter (net import/export at the PLN connection),0
+H06,41500,hybrid,7.08,10.0,2026-07-03,2026-09-01,5527,61,47,15-min,0,5526,0,3324,0.22453410530124843,-3.9544,11.936,1.7903046145494028,Grid-side meter (net import/export at the PLN connection),749
+H07,7700,hybrid,3.54,5.0,2026-07-13,2026-09-01,2762,50,2,15-min,0,48,0,2762,0.0,1.0549,3.9681,2.8618354166666666,Inverter-side AC consumption,0
+H08,33000,hybrid,3.3,5.0,2026-07-03,2026-09-01,3187,61,1,15-min,0,0,0,3187,0.0,,,,,0
