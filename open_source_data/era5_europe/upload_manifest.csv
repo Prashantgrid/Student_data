@@ -1,0 +1,10 @@
+site,original_filename,grid_latitude,grid_longitude,elevation_m,rows,missing_weather_values,complete_hourly_axis,sha256
+extremadura_spain,open-meteo-38.50N6.25W501m.csv,38.5,-6.25,501.0,314832,0,True,c0f424567328987542cf2ea5bf17de814fce20511dc14119753a2de8a7ebde6c
+puglia_italy,open-meteo-41.25N15.25E429m.csv,41.25,15.25,429.0,314832,0,True,0baf5398c4f009adf445e88e5d1e32d2d22e5c32532bea691a3d0e0f765b0a0a
+aragon_spain,open-meteo-41.50N1.00W591m.csv,41.5,-1.0,591.0,314832,0,True,0d5c30bd0caf4b782bd98f993a7cbd12b62cda7c03c00756ba1870f3a1091018
+cestas_france,open-meteo-44.75N0.75W64m.csv,44.75,-0.75,64.0,314832,0,True,81415152e1f57a3c0d3537f7949ddfea8b01bc55700ec6b34845490054dc3b92
+rovigo_italy,open-meteo-45.00N11.75E15m.csv,45.0,11.75,15.0,314832,0,True,1b70b1c1df3d02600986455ef32f577ed2ec6bfe7c887317ba8ba880348efe95
+hauts_de_france,open-meteo-50.50N2.25E125m.csv,50.5,2.25,125.0,314832,0,True,82f7d307e03cf86cc2fdd12039cda095673d778de75f74ee84f50f624e83621c
+meuro_germany,open-meteo-51.50N14.00E119m.csv,51.5,14.0,119.0,314832,0,True,18f2d797637e68698fcafa253c2b3bfda066148feeafd0ad0132fa853f521ec3
+shotwick_uk,open-meteo-53.25N3.00W9m.csv,53.25,-3.0,9.0,314832,0,True,d80f82188df2f98decc0b8be39c30a85f16bbb0486a2b646e378c32d45899d89
+schleswig_holstein_germany,open-meteo-54.50N9.00E1m.csv,54.5,9.0,1.0,314832,0,True,98397771859981347280fe16dd9e2814aebd301367f12cd614e31e4427f835e5
