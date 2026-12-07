@@ -1,0 +1,10 @@
+site,latitude,longitude,assets
+cestas_france,44.72,-0.8,"solar,batteries,transformers"
+meuro_germany,51.54,13.98,"solar,batteries,transformers"
+rovigo_italy,45.07,11.79,"solar,batteries,transformers"
+shotwick_uk,53.24,-3,"solar,batteries,transformers"
+extremadura_spain,38.45,-6.25,"solar,batteries,transformers"
+schleswig_holstein_germany,54.6,8.9,"wind,transformers"
+hauts_de_france,50.5,2.13,"wind,transformers"
+aragon_spain,41.58,-1.12,"wind,transformers"
+puglia_italy,41.36,15.31,"wind,transformers"
